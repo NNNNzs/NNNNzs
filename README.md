@@ -3,12 +3,23 @@
 前端 / 全栈工程师，关注 AI 应用开发、Agent、RAG 和智能家居。
 这里记录我的开源项目、技术实践和一些有意思的工具。
 
+<a href="https://www.nnnnzs.cn">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://www.nnnnzs.cn/api/readme/blog.svg?theme=dark">
+    <source media="(prefers-color-scheme: light)" srcset="https://www.nnnnzs.cn/api/readme/blog.svg?theme=light">
+    <img alt="NNNNzs 博客最近文章" src="https://www.nnnnzs.cn/api/readme/blog.svg?theme=light">
+  </picture>
+</a>
+
 ### Focus
 
-- AI 应用：Agent、RAG、LangChain / LangGraph
-- Web 全栈：Vue、React、Next.js、Node.js、TypeScript
-- 智能家居：Home Assistant、IoT、设备集成
-- Docker、Linux 与自托管服务
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/NNNNzs/NNNNzs/main/assets/interest-panel-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/NNNNzs/NNNNzs/main/assets/interest-panel-light.svg">
+  <img alt="我感兴趣的方向" src="https://raw.githubusercontent.com/NNNNzs/NNNNzs/main/assets/interest-panel-light.svg">
+</picture>
+
+Web 全栈：Vue、React、Next.js、Node.js、TypeScript
 
 ### Featured Projects
 
