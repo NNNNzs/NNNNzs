@@ -5,9 +5,9 @@
 
 <a href="https://www.nnnnzs.cn">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://www.nnnnzs.cn/api/readme/blog.svg?theme=dark">
-    <source media="(prefers-color-scheme: light)" srcset="https://www.nnnnzs.cn/api/readme/blog.svg?theme=light">
-    <img alt="NNNNzs 博客最近文章" src="https://www.nnnnzs.cn/api/readme/blog.svg?theme=light">
+    <source media="(prefers-color-scheme: dark)" srcset="https://www.nnnnzs.cn/api/readme/blog.svg?theme=dark&v=2">
+    <source media="(prefers-color-scheme: light)" srcset="https://www.nnnnzs.cn/api/readme/blog.svg?theme=light&v=2">
+    <img alt="NNNNzs 博客最近文章" src="https://www.nnnnzs.cn/api/readme/blog.svg?theme=light&v=2">
   </picture>
 </a>
 
